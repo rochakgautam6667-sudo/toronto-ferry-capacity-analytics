@@ -109,6 +109,6 @@ Ferry capacity is being deployed roughly uniformly across hours and seasons, whi
 | Resource | Link |
 |---|---|
 | 📓 Notebook | This repository |
-| 📄 Research Paper | [Add your Zenodo link here] |
-| 🌐 Streamlit App | [Add your Streamlit Cloud link here] |
+| 📄 Research Paper |  https://zenodo.org/records/21065618 |
+| 🌐 Streamlit App | https://toronto-ferry-capacity-analytics-4eyr3c6kewxfogzvibib2r.streamlit.app/ |
 | 🎥 Project Video | [Add your video link here] |
